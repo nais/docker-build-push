@@ -68,7 +68,7 @@ inputs:
     required: false
     default: ""
   sbom_check:
-    description: "SBOM normalization and linting mode: warn (default), error, or off"
+    description: "SBOM validation and linting mode: warn (default), error, or off"
     required: false
     default: "warn"
   platforms:
@@ -196,7 +196,7 @@ runs:
     - name: Generate SBOM, attest and sign image
       if: ${{ inputs.push_image == 'true' && inputs.salsa == 'true' }}
       id: attest-sign
-      uses: nais/attest-sign@bd2c77d4b9823efbb63458e643ea4d5acab15734 # ratchet:nais/attest-sign@v2
+      uses: nais/attest-sign@537dde3388f9cc7712a0c98a21e9d10fccbca8aa # ratchet:nais/attest-sign@v2
       with:
         image_ref: ${{ steps.image-ref.outputs.image }}
         sbom: ${{ inputs.byosbom }}
