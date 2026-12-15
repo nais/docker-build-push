@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/nais/docker-build-push/compare/v1.0.1...v1.0.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** bump nais/attest-sign to v2.1.13 ([5b1e45d](https://github.com/nais/docker-build-push/commit/5b1e45db716f590b5f1350f5a4972b5d68f0bef9))
+
 ## [1.0.1](https://github.com/nais/docker-build-push/compare/v1.0.0...v1.0.1) (2026-11-26)
 
 
